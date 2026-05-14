@@ -1,0 +1,21 @@
+# Local/private instance data
+private/
+/pipeline/
+
+# Secrets and local config
+.env
+.env.*
+.mcp.json
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Logs/build output
+*.log
+node_modules/
+dist/
+build/

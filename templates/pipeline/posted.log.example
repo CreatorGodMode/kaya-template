@@ -1,0 +1,7 @@
+# Posted Log Example
+
+Keep real logs private. Suggested schema:
+
+```text
+YYYY-MM-DD HH:MM local | brand | channel | pillar | process | topic-slug | status | notes
+```
