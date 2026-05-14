@@ -16,4 +16,4 @@ Use this prompt to generate draft-only content from private brand files.
 
 ## Hard Rule
 
-This public template is draft-only. Do not publish or schedule anything.
+Kaya Flow is draft-only by default. Do not publish or schedule anything.

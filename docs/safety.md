@@ -1,11 +1,11 @@
 # Safety
 
-Kaya is intentionally conservative.
+Kaya Flow is intentionally conservative.
 
 ## Defaults
 
 - Draft-only output
-- No live posting from the public template
+- No live posting from Kaya Flow
 - Private data stored under ignored paths
 - All channels paused until explicitly activated in a private instance
 - Human review before posting

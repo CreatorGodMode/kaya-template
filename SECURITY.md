@@ -1,6 +1,6 @@
 # Security
 
-Kaya is designed to keep private brand data out of the public template.
+Kaya Flow is designed to keep private brand data out of public repositories.
 
 ## Sensitive Data
 

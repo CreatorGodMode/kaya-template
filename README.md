@@ -1,14 +1,14 @@
-# Kaya
+# Kaya Flow
 
-Kaya is a template for building an agent-assisted content operating system.
+Kaya Flow is an agent-assisted content operating system for turning documented brand strategy into reviewed drafts.
 It helps a person or team define brand identity, voice, channels, reusable
 content processes, and review rituals so an AI coding agent can produce better
 drafts without guessing who it is writing for.
 
-This public template is draft-only. It does not include publisher integrations,
+Kaya Flow is draft-only by default. It does not include publisher integrations,
 automatic posting, account credentials, or live scheduling workflows.
 
-## What Kaya Includes
+## What Kaya Flow Includes
 
 - Brand identity and pillar templates
 - Voice rules, examples, and antipattern templates

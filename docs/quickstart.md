@@ -31,4 +31,4 @@ private brand files. Keep the output as a draft until a human approves it.
 ## 4. Run A Daily Draft Loop
 
 Ask your coding agent to read `prompts/daily-loop.md` and generate draft files
-only. The public template has no live publisher integration.
+only. Kaya Flow has no live publisher integration.

@@ -17,7 +17,7 @@ and follow instructions.
 ## Hard Rules
 
 - Never invent specifics.
-- Never post automatically from this public template.
+- Never post automatically from Kaya Flow.
 - Keep real brand data in ignored private paths.
 - Treat channel status as data. A paused channel stays paused.
 - Preserve human review as the final gate.

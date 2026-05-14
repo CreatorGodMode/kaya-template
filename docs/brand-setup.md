@@ -19,7 +19,7 @@ Pillars are topic territories. Each pillar should include:
 ## Voice
 
 Voice is built from examples and antipatterns. Use real reference material only
-in your private instance. The public template uses fictional examples.
+in your private instance. Kaya Flow uses fictional examples.
 
 ## Channels
 

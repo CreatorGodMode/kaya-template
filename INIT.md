@@ -1,6 +1,6 @@
 # INIT Protocol
 
-Use this protocol to create a private Kaya instance from the public template.
+Use this protocol to create a private Kaya instance from Kaya Flow.
 
 ## Phase 1: Brand Foundation
 
